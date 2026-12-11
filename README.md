@@ -28,7 +28,7 @@ Smaller projects: [Flight Check-in Agent](https://github.com/Prabin321/flight_ch
 
 ### Education
 
-**University of Texas at Arlington** · B.S. Computer Science, minor in Data Science · Honors College · expected Spring 2028  
+**University of Texas at Arlington** · B.S. Computer Science, minor in Data Science · Honors College · expected December 2027  
 Upsilon Pi Epsilon, international honor society for the computing and information disciplines (inducted November 19, 2026) · President's List and College of Engineering Dean's List (Spring 2026) · Phi Theta Kappa · Global Career Accelerator data analytics program
 
 **Dallas College** · A.S. Computer Science, 2023-2025
